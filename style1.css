@@ -1,0 +1,151 @@
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+        
+        body {
+            color: #f5f5f5;
+            background-color: black;
+        }
+        
+        h1 {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            font-size: 38px;
+            font-weight: 900;
+            background: #2A7B9B;
+            background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+            color: #ffffff;
+            margin: 30px auto;
+            width: 550px;
+            border: 3px solid blueviolet;
+            border-radius: 50px;
+            padding: 25px;
+            box-shadow: 2px 4px 30px blue;
+        }
+        
+        form {
+            width: 50%;
+            margin: 30px auto;
+            border-radius: 30px;
+        }
+        
+        fieldset {
+            border: 5px solid #0073e6;
+            border-radius: 20px;
+            padding: 15px;
+            margin: 30px;
+        }
+        
+        legend {
+            border: 3px solid #0073e6;
+            border-radius: 8px;
+            background-color: #215a92;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        
+        table {
+            width: 100%;
+            border-spacing: 20px;
+        }
+        
+        td {
+            padding: 5px;
+            vertical-align: top;
+        }
+        
+        label {
+            font-weight: bold;
+            color: yellow;
+        }
+        
+        input,
+        select,
+        textarea {
+            background: #00D0FC;
+            background: radial-gradient( #00D0FC, #3E1E68);
+            color: black;
+            padding: 14px;
+            font-weight: 600;
+            border: 2px solid rgb(128, 209, 14);
+            border-radius: 12px;
+            width: 100%;
+            font-size: 15px;
+        }
+        
+        input[readonly] {
+            background: #693382;
+            color: #f5f5f5;
+            border: 3px solid yellowgreen;
+        }
+        
+        input[type="radio"] {
+            height: 20px;
+            width: 25px;
+            cursor: pointer;
+        }
+        
+        input[type="file"] {
+            background: #00D0FC;
+            background: linear-gradient(90deg, rgba(0, 208, 252, 1) 100%, rgba(84, 105, 105, 1) 52%);
+        }
+        
+        input[type="reset"],
+        input[type="submit"] {
+            border: 5px solid rgb(53, 0, 128);
+            border-radius: 30px;
+            padding: 16px;
+            width: 100%;
+            margin: 5px;
+            background: #020024;
+            background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+            color: #ffffff;
+            font-size: larger;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        
+        select {
+            cursor: pointer;
+            background: #336D82;
+            background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, #3E1E68);
+            font-size: 15px;
+            font-weight: 600;
+        }
+        
+        textarea {
+            background: #336D82;
+            background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, #3E1E68);
+            font-size: 15px;
+            font-weight: 600;
+            resize: none;
+        }
+        
+        p {
+            display: none;
+            background-color: crimson;
+            border: 2px solid rgb(207, 204, 15);
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: 500;
+            width: 100%;
+            padding: 10px;
+            margin: 5px auto;
+        }
+        
+        input:focus+p {
+            display: block;
+        }
+        
+        img {
+            height: 30px;
+            width: 30px;
+            display: none;
+        }
+        
+        input[type="email"]:focus:valid+p~img.valid {
+            display: inline;
+        }
+        
+        input[type="email"]:focus:invalid+p~img.invalid {
+            display: inline;
+        }
